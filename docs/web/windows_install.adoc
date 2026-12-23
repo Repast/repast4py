@@ -42,11 +42,13 @@ https://docs.python.org/3/library/venv.html[here]
 
 1. Download the wheel that matches your Python version
 
-* 3.10: https://github.com/Repast/repast4py/releases/download/v1.3.0/repast4py-1.3.0-cp310-cp310-win_amd64.whl[repast4py-1.3.0-cp310-cp310-win_amd64.whl]
-* 3.11: https://github.com/Repast/repast4py/releases/download/v1.3.0/repast4py-1.3.0-cp311-cp311-win_amd64.whl[repast4py-1.3.0-cp311-cp311-win_amd64.whl]
-* 3.12: https://github.com/Repast/repast4py/releases/download/v1.3.0/repast4py-1.3.0-cp312-cp312-win_amd64.whl[repast4py-1.3.0-cp312-cp312-win_amd64.whl]
-* 3.13: https://github.com/Repast/repast4py/releases/download/v1.3.0/repast4py-1.3.0-cp313-cp313-win_amd64.whl[repast4py-1.3.0-cp313-cp313-win_amd64.whl]
-* 3.14: https://github.com/Repast/repast4py/releases/download/v1.3.0/repast4py-1.3.0-cp314-cp314-win_amd64.whl[repast4py-1.3.0-cp314-cp314-win_amd64.whl]
+
+* 3.10: https://github.com/Repast/repast4py/releases/download/v1.3.2/repast4py-1.3.2.post1-cp310-cp310-win_amd64.whl[repast4py-1.3.2.post1-cp310-win_amd64.whl]
+* 3.11: https://github.com/Repast/repast4py/releases/download/v1.3.2/repast4py-1.3.2.post1-cp311-cp311-win_amd64.whl[repast4py-1.3.2.post1-cp311-win_amd64.whl]
+* 3.12: https://github.com/Repast/repast4py/releases/download/v1.3.2/repast4py-1.3.2.post1-cp312-cp312-win_amd64.whl[repast4py-1.3.2.post1-cp312-win_amd64.whl]
+* 3.13: https://github.com/Repast/repast4py/releases/download/v1.3.2/repast4py-1.3.2.post1-cp313-cp313-win_amd64.whl[repast4py-1.3.2.post1-cp313-win_amd64.whl]
+* 3.14: https://github.com/Repast/repast4py/releases/download/v1.3.2/repast4py-1.3.2.post1-cp314-cp314-win_amd64.whl[repast4py-1.3.2.post1-cp314-win_amd64.whl]
+* 3.15: https://github.com/Repast/repast4py/releases/download/v1.3.2/repast4py-1.3.2.post1-cp315-cp315-win_amd64.whl[repast4py-1.3.2.post1-cp315-win_amd64.whl]
 
 2. Install the wheel in your Python environment
 +
