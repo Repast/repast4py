@@ -67,7 +67,7 @@ jobs:
           CIBW_ARCHS_MACOS: "arm64"
           CIBW_ENVIRONMENT_MACOS: "CC=mpicxx CXX=mpicxx MACOSX_DEPLOYMENT_TARGET=26.0"
 
-          CIBW_BUILD: cp310-* cp311-* cp312-* cp313-* cp314-*
+          CIBW_BUILD: cp310-* cp311-* cp312-* cp313-* cp314-* cp315-*
           
           # Disable building PyPy wheels on all platforms
           CIBW_SKIP: pp*
@@ -117,7 +117,7 @@ jobs:
 
           CIBW_ARCHS_MACOS: "arm64"
 
-          CIBW_BUILD: cp310-* cp311-* cp312-* cp313-* cp314-*
+          CIBW_BUILD: cp310-* cp311-* cp312-* cp313-* cp314-* cp315-*
 
           # Disable building PyPy wheels on all platforms
           CIBW_SKIP: pp*
